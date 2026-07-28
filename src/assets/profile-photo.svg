@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="480" rx="40" fill="url(#bg)"/>
+  <circle cx="240" cy="190" r="110" fill="#f8fafc" opacity="0.16"/>
+  <circle cx="240" cy="202" r="96" fill="#f8fafc" opacity="0.2"/>
+  <path d="M160 352c18-58 62-92 80-92s62 34 80 92" fill="#0f172a" opacity="0.85"/>
+  <circle cx="240" cy="205" r="76" fill="#f3d6c4"/>
+  <path d="M164 221c8-62 56-102 76-102 28 0 74 36 76 102" fill="#111827"/>
+  <circle cx="208" cy="204" r="8" fill="#111827"/>
+  <circle cx="272" cy="204" r="8" fill="#111827"/>
+  <path d="M214 250c14 16 30 16 44 0" stroke="#111827" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <circle cx="240" cy="240" r="120" fill="none" stroke="#ffffff" stroke-opacity="0.3" stroke-width="8"/>
+  <text x="240" y="426" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#f8fafc">AJAY KUMAR SAH</text>
+</svg>
