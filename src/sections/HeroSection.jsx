@@ -64,7 +64,7 @@ const HeroSection = () => {
               <div className="rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3 py-1 text-sm text-emerald-300">Online</div>
             </div>
             <div className="overflow-hidden rounded-[1.5rem] border border-white/10 bg-slate-950/80 p-3">
-              <img src="/src/assets/profile-photo.svg" alt="Ajay Kumar Sah" className="h-full w-full rounded-[1.2rem] object-cover" />
+              <img src="https://scontent.fktm3-1.fna.fbcdn.net/v/t39.30808-6/637440466_3348204802009194_6112053052794210920_n.jpg?stp=dst-jpg_tt6&cstp=mx1512x2016&ctp=s1512x2016&_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=egLH-VwRbCwQ7kNvwEMtKpu&_nc_oc=Adq6Bcb8cx6mkaJMf1GZLDlZ7qGfvtrCRg8fVqh3VmJLGveHJ9Yb_K2Lkkm_87Kx6OoIOBKgjyFj2SZ4KHTy3PE_&_nc_zt=23&_nc_ht=scontent.fktm3-1.fna&_nc_gid=VR3D8KflpRiJ6MBxg59yVw&_nc_ss=7b2a8&oh=00_AQA5-tfZuhKdcL48jUMfqpZL6hcD6SDXh5BVN4iHmBzLvQ&oe=6A6E1FA9" alt="Ajay Kumar Sah" className="h-full w-full rounded-[1.2rem] object-cover" />
             </div>
             <div className="mt-6 flex items-center gap-3 text-slate-400">
               <Send size={18} className="text-cyan-300" />
